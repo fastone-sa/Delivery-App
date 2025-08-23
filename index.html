@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تجربة تطبيق توصيل مطعم الرومانسية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>تطبيق توصيل مطعم الرومانسية - تجربة أولى</header>
+  <main>
+    <!-- Login Screen -->
+    <section id="login-screen">
+      <h2>تسجيل الدخول</h2>
+      <label for="phone-input">رقم الهاتف (مثال: +9665xxxxxxxx أو 009665xxxxxxxx)</label>
+      <input id="phone-input" type="text" placeholder="+9665xxxxxxxx أو 009665xxxxxxxx" />
+      <button id="login-btn">دخول</button>
+    </section>
+
+    <!-- Menu Screen -->
+    <section id="menu-screen" class="hidden">
+      <nav>
+        <button id="nav-menu" disabled>القائمة</button>
+        <button id="nav-cart">السلة (<span id="cart-count">0</span>)</button>
+        <button id="nav-admin">لوحة التحكم</button>
+        <button id="nav-logout">تسجيل خروج</button>
+      </nav>
+      <h2>قائمة الأطباق</h2>
+      <div id="dishes-list"></div>
+    </section>
+
+    <!-- Dish Detail -->
+    <section id="dish-detail-screen" class="hidden">
+      <button id="back-to-menu">← رجوع</button>
+      <h2 id="dish-name"></h2>
+      <p id="dish-description">وصف الطبق هنا...</p>
+      <p class="dish-price" id="dish-price"></p>
+      <button class="add-to-cart" id="add-to-cart-btn">أضف إلى السلة</button>
+    </section>
+
+    <!-- Cart Screen -->
+    <section id="cart-screen" class="hidden">
+      <button id="back-to-menu-from-cart">← رجوع</button>
+      <h2>السلة</h2>
+      <div id="cart-items"></div>
+      <button id="checkout-btn">الدفع (تجريبي)</button>
+    </section>
+
+    <!-- Admin Panel -->
+    <section id="admin-screen" class="hidden">
+      <button id="back-to-menu-from-admin">← رجوع</button>
+      <h2>لوحة تحكم المشرف</h2>
+      <div id="orders-list"></div>
+    </section>
+  </main>
+
+  <div id="notification" class="notification"></div>
+
+  <footer>© 2025 مطعم الرومانسية - تجربة تجريبية فقط</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo&display=swap');
+body {
+  font-family: 'Cairo', sans-serif;
+  margin: 0; padding: 0; background: #fff0f0;
+  color: #900;
+  display: flex; flex-direction: column; min-height: 100vh;
+}
+header {
+  background: #c62828;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+main {
+  flex-grow: 1;
+  padding: 1rem;
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  box-shadow: 0 0 10px rgba(200,0,0,0.2);
+  border-radius: 10px;
+}
+nav {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+nav button {
+  background: #c62828;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin: 0 0.3rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+nav button:disabled {
+  background: #f48fb1;
+  cursor: default;
+}
+.hidden { display: none; }
+input[type="text"], input[type="number"] {
+  width: 100%;
+  padding: 0.6rem;
+  margin: 0.3rem 0 1rem 0;
+  font-size: 1rem;
+  border: 1px solid #c62828;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+button.add-to-cart {
+  background: #c62828;
+  color: white;
+  border: none;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.dish-card {
+  border: 1px solid #c62828;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #fff0f0;
+}
+.dish-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+.dish-price {
+  color: #b71c1c;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #c62828cc;
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #900;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  z-index: 1000;
+}
+.notification.show {
+  opacity: 1;
+}
+footer {
+  text-align: center;
+  padding: 0.5rem;
+  color: #900;
+  background: #ffe5e5;
+  font-size: 0.9rem;
+}
